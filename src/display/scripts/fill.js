@@ -11,5 +11,5 @@ const totalDebtCalc = (-1 * financeValues.creditCardsDebt) + (-1 * financeValues
 totalDebt.innerText = usdFormatter.format(totalDebtCalc);
 cash.innerText = usdFormatter.format(financeValues.cash);
 credit.innerText = usdFormatter.format(financeValues.creditCardsAvail);
-const otherCashCalc = financeValues.cash + financeValues.assets;
+const otherCashCalc = financeValues.assets;
 otherCash.innerText = usdFormatter.format(otherCashCalc);
